@@ -1,0 +1,6 @@
+[BLOCKED_APPS]
+Netflix
+
+[BLOCKED_DOMAINS]
+google.com
+*.google.com
